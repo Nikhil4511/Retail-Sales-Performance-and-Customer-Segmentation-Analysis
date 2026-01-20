@@ -73,3 +73,7 @@ This project follows a traditional database-driven analysis approach, strengthen
 
 ## Screenshot
 <img width="942" height="633" alt="Screenshot 2026-01-20 150218" src="https://github.com/user-attachments/assets/3374efe6-4b54-40b2-8713-961a86098a23" />
+
+## Conclusion
+
+This project demonstrates how SQL can be used to analyze retail sales data and extract actionable business insights.
